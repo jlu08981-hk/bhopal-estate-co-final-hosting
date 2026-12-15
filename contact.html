@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit & contact – Bhopal Estate Co.</title>
+<meta name="description" content="Plan a site visit or request the brochure from Bhopal Estate Co.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M12 56V30a20 20 0 0 1 40 0v26z' fill='none' stroke='%234A0E24' stroke-width='5'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="progress"></div>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="properties.html">Residences</a><a href="index.html#how">How it works</a><a href="contact.html" aria-current="page">Visit &amp; contact</a></nav>
+  <div class="hdr-r"><a class="btn btn-small" href="contact.html?topic=visit#book">Plan a visit</a><button class="mbtn" id="menuBtn" aria-expanded="false" aria-controls="overlay">Menu</button></div>
+</header>
+<div class="overlay" id="overlay" aria-label="Menu">
+  <div class="ov-top"><a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a><button class="ov-close" id="closeBtn">Close</button></div>
+  <div class="ov-grid">
+    <div><h4>Explore</h4><a href="index.html" style="--i:0">Home</a><a href="properties.html" style="--i:1">Residences</a><a href="contact.html" style="--i:2">Visit &amp; contact</a><a href="index.html#how" style="--i:3">How it works</a></div>
+    <div class="sm"><h4>Visit</h4><a href="contact.html?topic=visit#book" style="--i:4">Plan a site visit</a><a href="contact.html?topic=brochure#book" style="--i:5">Request the brochure</a><a href="contact.html#faq" style="--i:6">Questions</a></div>
+    <div class="sm"><h4>Contact</h4><a href="mailto:bhopalestateco@gmail.com" style="--i:7">bhopalestateco@gmail.com</a><a href="tel:+919664643796" style="--i:8">+91 96646 43796</a><a href="https://instagram.com/bhopal_estate_co" style="--i:9">@bhopal_estate_co</a></div>
+  </div>
+</div>
+<main>
+
+<section class="page-hero"><h1>Let us meet on your plot.</h1><p>Tell us which residence you like. We will meet you on site and walk you through it in AR.</p></section>
+
+<section class="section" id="book" style="padding-top:30px"><div class="wrap contact">
+  <div class="contact-info"><h2>Plan a site visit</h2><p>We reply within one working day with two time slots to choose from. Prefer to read first? Ask for the brochure instead.</p>
+    <h3>Speak to</h3><p>Bhopal Estate Co</p>
+    <h3>Visit us</h3><p>Bhopal Estate Co. office, Arera Colony, Bhopal, Madhya Pradesh</p>
+    <h3>Reach us</h3><p><a href="mailto:bhopalestateco@gmail.com">bhopalestateco@gmail.com</a><br><a href="tel:+919664643796">+91 96646 43796</a><br><a href="https://instagram.com/bhopal_estate_co">@bhopal_estate_co on Instagram</a></p>
+    <p><a class="btn" href="https://wa.me/919664643796?text=Hi%20Bhopal%20Estate%20Co.%2C%20I%27d%20like%20to%20plan%20a%20site%20visit.">Chat on WhatsApp</a></p>
+    <h3>Hours</h3><p>Monday to Saturday, 10 am to 7 pm</p></div>
+  <form id="contactForm" novalidate>
+    <label>I would like to<select id="topic"><option value="visit">Plan a site visit</option><option value="brochure">Request the brochure</option><option value="other">Ask something else</option></select></label>
+    <label>Name<input type="text" id="name" required autocomplete="name"></label>
+    <label>Email<input type="email" id="email" required autocomplete="email"></label>
+    <label>Property<select id="property"><option>Aster Heights</option><option>Cedar Row Villas</option><option>The Courtyard</option><option>Lakeview Residency</option><option>Maple Grove Villas</option><option>Orbit Business Park</option></select></label>
+    <label>Message<textarea id="message" rows="4"></textarea></label>
+    <button class="btn" type="submit">Send request</button><p class="form-msg" id="formMsg" role="status"></p>
+  </form>
+</div></section>
+
+<section class="section alt"><div class="wrap find">
+  <div class="arch rv-img"><img src="images/courtyard.jpg" alt="Indoor courtyard with a tree and a pebble garden" loading="lazy"></div>
+  <div><h2>Find the studio</h2><p>Come to Arera Colony and look for the Bhopal Estate Co. board near the park. Parking is free for visitors, and we can share a live location on WhatsApp.</p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Arera+Colony+Bhopal" target="_blank" rel="noopener">Open in Google Maps</a></div>
+</div></section>
+
+<section class="section" id="faq"><div class="wrap"><div class="sec-head"><h2>Questions buyers ask</h2></div><div class="faq">
+<details><summary>Do I need a headset?</summary><p>No. Bhopal Estate Co. runs in the app on any recent Android phone or iPhone.</p></details>
+<details><summary>Is the AR model accurate?</summary><p>Models are built from the architect’s drawings at true scale. Finishes may differ slightly in the final building.</p></details>
+<details><summary>How long is a site visit?</summary><p>About 45 minutes. The AR walk-through takes around 12 minutes, the rest is time for your questions.</p></details>
+<details><summary>Does it cost anything?</summary><p>Site visits and AR walk-throughs are free. You only pay when you book a property.</p></details>
+<details><summary>Can I bring family?</summary><p>Yes. Up to four people can view the same model on separate phones at once.</p></details>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="cols">
+  <div><a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a><p class="brand-p">Villas, flats and commercial spaces across Bhopal, with augmented reality so you can see the finished home on the real plot.</p></div>
+  <div><h4>Explore</h4><nav class="v" aria-label="Footer"><a href="index.html">Home</a><a href="index.html#how">How it works</a><a href="properties.html">Residences</a><a href="contact.html">Visit &amp; contact</a></nav></div>
+  <div><h4>Contact</h4><nav class="v"><a href="contact.html?topic=visit#book">Plan a site visit</a><a href="contact.html?topic=brochure#book">Request the brochure</a><a href="mailto:bhopalestateco@gmail.com">bhopalestateco@gmail.com</a><a href="tel:+919664643796">+91 96646 43796</a><a href="https://instagram.com/bhopal_estate_co">Instagram</a></nav></div>
+</div>
+<div class="legal-row"><p>The images and 3D models on this site are illustrations for inspiration. They are not approved plans. What can actually be built depends on permission from the local authorities.</p><p>© <span id="yr">2026</span> Bhopal Estate Co.</p></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>

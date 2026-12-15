@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore. See. Decide. – Bhopal Estate Co.</title>
+<meta name="description" content="Bhopal Estate Co. – villas, flats and commercial spaces in Bhopal, with augmented reality walk-throughs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M12 56V30a20 20 0 0 1 40 0v26z' fill='none' stroke='%234A0E24' stroke-width='5'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="progress"></div>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a>
+  <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="properties.html">Residences</a><a href="index.html#how">How it works</a><a href="contact.html">Visit &amp; contact</a></nav>
+  <div class="hdr-r"><a class="btn btn-small" href="contact.html?topic=visit#book">Plan a visit</a><button class="mbtn" id="menuBtn" aria-expanded="false" aria-controls="overlay">Menu</button></div>
+</header>
+<div class="overlay" id="overlay" aria-label="Menu">
+  <div class="ov-top"><a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a><button class="ov-close" id="closeBtn">Close</button></div>
+  <div class="ov-grid">
+    <div><h4>Explore</h4><a href="index.html" style="--i:0">Home</a><a href="properties.html" style="--i:1">Residences</a><a href="contact.html" style="--i:2">Visit &amp; contact</a><a href="index.html#how" style="--i:3">How it works</a></div>
+    <div class="sm"><h4>Visit</h4><a href="contact.html?topic=visit#book" style="--i:4">Plan a site visit</a><a href="contact.html?topic=brochure#book" style="--i:5">Request the brochure</a><a href="contact.html#faq" style="--i:6">Questions</a></div>
+    <div class="sm"><h4>Contact</h4><a href="mailto:bhopalestateco@gmail.com" style="--i:7">bhopalestateco@gmail.com</a><a href="tel:+919664643796" style="--i:8">+91 96646 43796</a><a href="https://instagram.com/bhopal_estate_co" style="--i:9">@bhopal_estate_co</a></div>
+  </div>
+</div>
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <h1 aria-label="Explore. See. Decide."><span class="ln" aria-hidden="true"><span style="--d:0">Explore.</span></span><span class="ln" aria-hidden="true"><span style="--d:1">See.</span></span><span class="ln" aria-hidden="true"><span style="--d:2">Decide.</span></span></h1>
+    <p class="lead">Stand on the plot, point your phone, and watch the finished home rise in front of you. Villas, apartments and commercial spaces across Bhopal.</p>
+    <div class="hero-actions"><a class="btn" href="properties.html">View residences</a><a class="link" href="contact.html?topic=visit#book">Plan a private visit</a></div>
+    <div class="hero-facts"><div><b>Free</b>site visits</div><div><b>12 min</b>AR walk-through</div><div><b>6</b>residences, 3 types</div></div>
+  </div>
+  <div class="hero-img"><div class="arch"><img src="images/penthouse-blue.jpg" alt="Penthouse living room with floor-to-ceiling glass and a view over the city at dusk"></div><div class="tag"><b>Aster Heights</b><span>Tower B, from ₹ 34 L</span></div></div>
+</section>
+
+<section class="statement"><p>We make buyers certain before the first brick.</p><a class="link" href="#how">See how it works</a></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><h2>Selected residences</h2><p>Three places we are proud to show, from a family villa to a ready commercial address.</p></div>
+  <div class="picks"><article class="pick"><div class="arch rv-img"><img src="images/villa-modern.jpg" alt="Cedar Row Villas, a two-storey villa with a timber-lined terrace" loading="lazy"></div><div class="pick-body"><h3>Cedar Row Villas</h3><p class="loc-line">Kolar Road, Bhopal. 4 BHK.</p><p class="price">From ₹ 1.9 Cr</p><a class="link" href="properties.html?q=Cedar+Row+Villas#collection">View residence</a></div></article><article class="pick"><div class="arch rv-img"><img src="images/tower-wood.jpg" alt="Aster Heights, a modern residential tower with timber balconies" loading="lazy"></div><div class="pick-body"><h3>Aster Heights</h3><p class="loc-line">Arera Colony, Bhopal. 1–3 BHK.</p><p class="price">From ₹ 34 L</p><a class="link" href="properties.html?q=Aster+Heights#collection">View residence</a></div></article><article class="pick"><div class="arch rv-img"><img src="images/brick-block.jpg" alt="The Courtyard, a brick building with timber balconies among trees" loading="lazy"></div><div class="pick-body"><h3>The Courtyard</h3><p class="loc-line">Hoshangabad Road, Bhopal. Retail + office.</p><p class="price">From ₹ 1.6 Cr</p><a class="link" href="properties.html?q=The+Courtyard#collection">View residence</a></div></article></div>
+</div></section>
+
+<section class="section dark"><div class="wrap">
+  <div class="sec-head"><h2>Rooms with a sense of place</h2><p>A look at the kind of interiors our partner builders design for. Sample images for inspiration.</p></div>
+  <div class="interiors">
+    <figure><div class="arch rv-img"><img src="images/penthouse-swing.jpg" alt="Penthouse living room with a hand-painted mural and a wooden swing" loading="lazy"></div><figcaption>The swing room<span>Hand-painted mural, jute and teak</span></figcaption></figure>
+    <figure><div class="arch rv-img"><img src="images/penthouse-stone.jpg" alt="Double-height living room with sheer curtains and a stone floor" loading="lazy"></div><figcaption>The double-height lounge<span>Sheer curtains and honed stone</span></figcaption></figure>
+    <figure><div class="arch rv-img"><img src="images/courtyard.jpg" alt="Indoor courtyard with a tree and a pebble garden" loading="lazy"></div><figcaption>The courtyard<span>Open to sky, planted at the centre</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="section alt"><div class="wrap"><div class="villa">
+  <div class="vimg" data-par><img src="images/villa-tile.jpg" alt="Whitewashed villa with clay-tile roofs and an arched entrance" loading="lazy"></div>
+  <div class="vtext"><h2>Villas with room to breathe</h2><p>Private gardens, wide lanes and quiet neighbourhoods around Bhopal. Walk through each villa in AR before you visit, and see where the lawn and the garage will be.</p><a class="btn" href="properties.html#gallery">See the gallery</a></div>
+</div></div></section>
+
+<section class="section" id="how"><div class="wrap">
+  <div class="sec-head"><h2>From wish to plot</h2><p>Four unhurried steps. You can stop after any of them.</p></div>
+  <ol class="steps">
+    <li><span class="num">1</span><span class="tg">At your own pace</span><h3>Explore the residences</h3><p>See every property and what could stand on each plot.</p></li>
+    <li><span class="num">2</span><span class="tg">No obligation</span><h3>Request the brochure</h3><p>All the drawings and prices for the property, in one place.</p></li>
+    <li><span class="num">3</span><span class="tg">On location</span><h3>Walk the plot with us</h3><p>Stand on site, point your phone and see the building at true scale.</p></li>
+    <li><span class="num">4</span><span class="tg">Your choice</span><h3>You decide what is next</h3><p>We share the right information and contacts, then step back.</p></li>
+  </ol>
+</div></section>
+
+<section class="section alt"><div class="wrap">
+  <div class="sec-head"><h2>What are you looking for?</h2></div>
+  <div class="tabs" role="tablist" aria-label="Choose what you are looking for"><button role="tab" aria-selected="true" data-i="0">A home with a view</button><button role="tab" aria-selected="false" data-i="1">A family villa</button><button role="tab" aria-selected="false" data-i="2">Space for business</button><button role="tab" aria-selected="false" data-i="3">An investment</button></div>
+  <div class="wish on" role="tabpanel" data-i="0"><div class="arch"><img src="images/lake-block.jpg" alt="Apartment block with glass balconies" loading="lazy"></div><div><h3>A home high above the neighbourhood</h3><p>Wake up above the tree line, with the lake or the skyline outside your window. Pick your floor in 3D before you pick your flat.</p><div class="fits"><span>Fits</span><a class="link" href="properties.html?q=Aster+Heights#collection">Aster Heights</a><a class="link" href="properties.html?q=Lakeview+Residency#collection">Lakeview Residency</a></div></div></div>
+  <div class="wish" role="tabpanel" data-i="1"><div class="arch"><img src="images/villa-green.jpg" alt="Garden villa with a stepping-stone lawn" loading="lazy"></div><div><h3>Space for the whole family</h3><p>Gardens, quiet lanes and room to grow. Walk through the plot to see where the lawn and the garage will be.</p><div class="fits"><span>Fits</span><a class="link" href="properties.html?q=Cedar+Row+Villas#collection">Cedar Row Villas</a><a class="link" href="properties.html?q=Maple+Grove+Villas#collection">Maple Grove Villas</a></div></div></div>
+  <div class="wish" role="tabpanel" data-i="2"><div class="arch"><img src="images/brick-block.jpg" alt="Brick building with timber balconies among trees" loading="lazy"></div><div><h3>A place to work where people pass by</h3><p>Shopfronts on the ground floor, offices above. See footfall, parking and neighbours before you sign.</p><div class="fits"><span>Fits</span><a class="link" href="properties.html?q=The+Courtyard#collection">The Courtyard</a><a class="link" href="properties.html?q=Orbit+Business+Park#collection">Orbit Business Park</a></div></div></div>
+  <div class="wish" role="tabpanel" data-i="3"><div class="arch"><img src="images/tower-wood.jpg" alt="Modern tower with timber balconies" loading="lazy"></div><div><h3>Know what you are buying into</h3><p>Compare price per sq ft, completion status and the neighbourhood side by side, with the finished building in front of you.</p><div class="fits"><span>Fits</span><a class="link" href="properties.html?q=Lakeview+Residency#collection">Lakeview Residency</a><a class="link" href="properties.html?q=Orbit+Business+Park#collection">Orbit Business Park</a></div></div></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><h2>In the middle of the city, away from the noise</h2></div>
+  <div class="loc"><div><strong data-count="8" data-suffix=" min">0</strong><span>walk to the main road</span></div><div><strong data-count="3">0</strong><span>schools within 2 km</span></div><div><strong data-count="25" data-suffix=" min">0</strong><span>drive to the airport</span></div><div><strong data-count="40" data-suffix=" ac">0</strong><span>of green space within 3 km</span></div></div>
+</div></section>
+
+<section class="section alt" id="about"><div class="wrap about">
+  <div class="arch rv-img"><img src="images/courtyard.jpg" alt="Indoor courtyard with a tree, a pebble garden and a view through to the terrace" loading="lazy"></div>
+  <div><h2>We make buyers certain before the first brick</h2>
+    <p>Bhopal Estate Co. helps families find villas, flats and commercial spaces across Bhopal. Buyers used to decide from brochures and drawings. We use augmented reality so you can see the finished home on the real plot first.</p>
+    <p>Every visit is personal. You speak to Bhopal Estate Co directly, walk the plot together and get clear answers on price, paperwork and timelines.</p>
+    <ul class="ticks"><li>True-scale models from architect drawings</li><li>Works on any recent Android phone or iPhone</li><li>Nearby services mapped within 3 km</li></ul>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="quotes" id="quotes">
+    <blockquote class="quote on"><p>“I stood on an empty plot and saw my balcony. I booked that week.”</p><cite>Neha Joshi, buyer at Aster Heights</cite></blockquote>
+    <blockquote class="quote"><p>“The school and metro markers answered half my questions before I met the agent.”</p><cite>Rohit Verma, buyer at Lakeview Residency</cite></blockquote>
+    <blockquote class="quote"><p>“We cut site visits by half and buyers arrive already sure about the layout.”</p><cite>Anita Rao, sales head, partner builder</cite></blockquote>
+  </div>
+  <div class="dots" id="dots" aria-label="Choose testimonial"></div>
+</div></section>
+
+<section class="cta dark"><h2>Inspiration is the start. Then it gets concrete.</h2><a class="btn btn-gold" href="contact.html?topic=visit#book">Plan a site visit</a></section>
+</main>
+<footer class="site-footer"><div class="cols">
+  <div><a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a><p class="brand-p">Villas, flats and commercial spaces across Bhopal, with augmented reality so you can see the finished home on the real plot.</p></div>
+  <div><h4>Explore</h4><nav class="v" aria-label="Footer"><a href="index.html">Home</a><a href="index.html#how">How it works</a><a href="properties.html">Residences</a><a href="contact.html">Visit &amp; contact</a></nav></div>
+  <div><h4>Contact</h4><nav class="v"><a href="contact.html?topic=visit#book">Plan a site visit</a><a href="contact.html?topic=brochure#book">Request the brochure</a><a href="mailto:bhopalestateco@gmail.com">bhopalestateco@gmail.com</a><a href="tel:+919664643796">+91 96646 43796</a><a href="https://instagram.com/bhopal_estate_co">Instagram</a></nav></div>
+</div>
+<div class="legal-row"><p>The images and 3D models on this site are illustrations for inspiration. They are not approved plans. What can actually be built depends on permission from the local authorities.</p><p>© <span id="yr">2026</span> Bhopal Estate Co.</p></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
