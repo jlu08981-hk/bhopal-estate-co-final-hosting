@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residences – Bhopal Estate Co.</title>
+<meta name="description" content="Bhopal Estate Co. – browse villas, apartments and commercial spaces in Bhopal.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M12 56V30a20 20 0 0 1 40 0v26z' fill='none' stroke='%234A0E24' stroke-width='5'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="progress"></div>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="properties.html" aria-current="page">Residences</a><a href="index.html#how">How it works</a><a href="contact.html">Visit &amp; contact</a></nav>
+  <div class="hdr-r"><a class="btn btn-small" href="contact.html?topic=visit#book">Plan a visit</a><button class="mbtn" id="menuBtn" aria-expanded="false" aria-controls="overlay">Menu</button></div>
+</header>
+<div class="overlay" id="overlay" aria-label="Menu">
+  <div class="ov-top"><a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a><button class="ov-close" id="closeBtn">Close</button></div>
+  <div class="ov-grid">
+    <div><h4>Explore</h4><a href="index.html" style="--i:0">Home</a><a href="properties.html" style="--i:1">Residences</a><a href="contact.html" style="--i:2">Visit &amp; contact</a><a href="index.html#how" style="--i:3">How it works</a></div>
+    <div class="sm"><h4>Visit</h4><a href="contact.html?topic=visit#book" style="--i:4">Plan a site visit</a><a href="contact.html?topic=brochure#book" style="--i:5">Request the brochure</a><a href="contact.html#faq" style="--i:6">Questions</a></div>
+    <div class="sm"><h4>Contact</h4><a href="mailto:bhopalestateco@gmail.com" style="--i:7">bhopalestateco@gmail.com</a><a href="tel:+919664643796" style="--i:8">+91 96646 43796</a><a href="https://instagram.com/bhopal_estate_co" style="--i:9">@bhopal_estate_co</a></div>
+  </div>
+</div>
+<main>
+
+<section class="page-hero"><h1>The collection</h1><p>Six residences across Bhopal. Choose one to see the details, then choose your floor.</p></section>
+
+<section class="section" id="collection" style="padding-top:30px"><div class="wrap">
+  <div class="tools"><div class="filters" role="group" aria-label="Filter properties"><button class="chip active" data-filter="all">All</button><button class="chip" data-filter="apartment">Apartments</button><button class="chip" data-filter="villa">Villas</button><button class="chip" data-filter="commercial">Commercial</button></div>
+  <input class="search" id="search" type="search" placeholder="Search by name or area" aria-label="Search properties"></div>
+  <div class="collection"><div class="list">
+<article class="row" tabindex="0" data-type="apartment" data-name="aster heights arera colony"><div class="row-head"><h3>Aster Heights</h3><span class="rprice">₹ 34 L</span><span class="rmeta">Arera Colony, Bhopal. 1–3 BHK.</span></div>
+<div class="row-detail"><div class="arch"><img src="images/tower-wood.jpg" alt="Aster Heights, a modern residential tower with timber balconies"></div><div class="d-info"><span class="badge">Under construction</span><div class="pstats"><div>Area<b>650–1,720 sq ft</b></div><div>Per sq ft<b>₹5,200+</b></div><div>From<b>₹ 34 L</b></div></div><div class="d-actions"><a class="btn btn-small" href="contact.html?topic=visit&amp;property=Aster%20Heights#book">Book a visit</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Arera+Colony+Bhopal" target="_blank" rel="noopener">Open in Maps</a></div></div></div></article>
+<article class="row" tabindex="0" data-type="villa" data-name="cedar row villas kolar road"><div class="row-head"><h3>Cedar Row Villas</h3><span class="rprice">₹ 1.9 Cr</span><span class="rmeta">Kolar Road, Bhopal. 4 BHK.</span></div>
+<div class="row-detail"><div class="arch"><img src="images/villa-modern.jpg" alt="Cedar Row Villas, a two-storey villa with a timber-lined terrace"></div><div class="d-info"><span class="badge">Launching soon</span><div class="pstats"><div>Area<b>2,900 sq ft</b></div><div>Per sq ft<b>₹6,550</b></div><div>From<b>₹ 1.9 Cr</b></div></div><div class="d-actions"><a class="btn btn-small" href="contact.html?topic=visit&amp;property=Cedar%20Row%20Villas#book">Book a visit</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Kolar+Road+Bhopal" target="_blank" rel="noopener">Open in Maps</a></div></div></div></article>
+<article class="row" tabindex="0" data-type="commercial" data-name="the courtyard hoshangabad road"><div class="row-head"><h3>The Courtyard</h3><span class="rprice">₹ 1.6 Cr</span><span class="rmeta">Hoshangabad Road, Bhopal. Retail + office.</span></div>
+<div class="row-detail"><div class="arch"><img src="images/brick-block.jpg" alt="The Courtyard, a brick building with timber balconies among trees"></div><div class="d-info"><span class="badge">Ready to move</span><div class="pstats"><div>Area<b>1,100 sq ft+</b></div><div>Per sq ft<b>₹14,500</b></div><div>From<b>₹ 1.6 Cr</b></div></div><div class="d-actions"><a class="btn btn-small" href="contact.html?topic=visit&amp;property=The%20Courtyard#book">Book a visit</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Hoshangabad+Road+Bhopal" target="_blank" rel="noopener">Open in Maps</a></div></div></div></article>
+<article class="row" tabindex="0" data-type="apartment" data-name="lakeview residency shahpura"><div class="row-head"><h3>Lakeview Residency</h3><span class="rprice">₹ 54 L</span><span class="rmeta">Shahpura, Bhopal. 2 BHK.</span></div>
+<div class="row-detail"><div class="arch"><img src="images/lake-block.jpg" alt="Lakeview Residency, a white and brick-red apartment block with glass balconies"></div><div class="d-info"><span class="badge">Under construction</span><div class="pstats"><div>Area<b>1,050 sq ft</b></div><div>Per sq ft<b>₹5,140</b></div><div>From<b>₹ 54 L</b></div></div><div class="d-actions"><a class="btn btn-small" href="contact.html?topic=visit&amp;property=Lakeview%20Residency#book">Book a visit</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Shahpura+Bhopal" target="_blank" rel="noopener">Open in Maps</a></div></div></div></article>
+<article class="row" tabindex="0" data-type="villa" data-name="maple grove villas bawadiya kalan"><div class="row-head"><h3>Maple Grove Villas</h3><span class="rprice">₹ 1.35 Cr</span><span class="rmeta">Bawadiya Kalan, Bhopal. 3 BHK.</span></div>
+<div class="row-detail"><div class="arch"><img src="images/villa-green.jpg" alt="Maple Grove Villas, a garden villa with a sage green upper floor"></div><div class="d-info"><span class="badge">Ready to move</span><div class="pstats"><div>Area<b>2,200 sq ft</b></div><div>Per sq ft<b>₹6,140</b></div><div>From<b>₹ 1.35 Cr</b></div></div><div class="d-actions"><a class="btn btn-small" href="contact.html?topic=visit&amp;property=Maple%20Grove%20Villas#book">Book a visit</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Bawadiya+Kalan+Bhopal" target="_blank" rel="noopener">Open in Maps</a></div></div></div></article>
+<article class="row" tabindex="0" data-type="commercial" data-name="orbit business park ayodhya bypass"><div class="row-head"><h3>Orbit Business Park</h3><span class="rprice">₹ 2.4 Cr</span><span class="rmeta">Ayodhya Bypass, Bhopal. Office floors.</span></div>
+<div class="row-detail"><div class="arch"><img src="images/house-brick.jpg" alt="Orbit Business Park, a brick and timber building with a landscaped entrance"></div><div class="d-info"><span class="badge">Launching soon</span><div class="pstats"><div>Area<b>2,000 sq ft+</b></div><div>Per sq ft<b>₹11,800</b></div><div>From<b>₹ 2.4 Cr</b></div></div><div class="d-actions"><a class="btn btn-small" href="contact.html?topic=visit&amp;property=Orbit%20Business%20Park#book">Book a visit</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Ayodhya+Bypass+Bhopal" target="_blank" rel="noopener">Open in Maps</a></div></div></div></article>
+<p class="none" id="none">No residences match. Clear the search or pick another type.</p></div>
+  <aside class="panel" id="panel" aria-live="polite"></aside></div>
+</div></section>
+
+<section class="section alt" id="configurator"><div class="wrap config" id="config">
+  <div class="arch"><img src="images/tower-wood.jpg" alt="Aster Heights, a modern residential tower with timber balconies"><div class="chipbox" id="chipbox"></div></div>
+  <div><h2>Choose your residence at Aster Heights</h2><p>Pick a floor and a flat. The price updates as you choose, and higher floors carry a small premium.</p>
+    <div class="sc-label">Floor</div><div class="floors" id="floors" role="group" aria-label="Floors"></div>
+    <div class="sc-label">Flat</div><div class="flats" id="flats" role="group" aria-label="Flats"></div>
+    <div class="readout" aria-live="polite"><div class="rp" id="rp"></div><div class="rd" id="rd"></div></div>
+    <a class="btn" id="bookUnit" href="contact.html?topic=visit#book">Book this residence</a></div>
+</div></section>
+
+<section class="section" id="gallery"><div class="wrap">
+  <div class="sec-head"><h2>Gallery</h2><p>Villas and interiors from our partner builders. Click a photo to enlarge it, then use the arrow keys.</p></div>
+  <div class="gal"><button class="g-item" aria-label="Open photo: Modern villa with a timber-lined balcony and landscaped garden"><img src="images/villa-modern.jpg" alt="Modern villa with a timber-lined balcony and landscaped garden" loading="lazy"></button><button class="g-item" aria-label="Open photo: Penthouse living room with a hand-painted mural and a wooden swing"><img src="images/penthouse-swing.jpg" alt="Penthouse living room with a hand-painted mural and a wooden swing" loading="lazy"></button><button class="g-item" aria-label="Open photo: Whitewashed villa with clay-tile roofs and an arched entrance"><img src="images/villa-tile.jpg" alt="Whitewashed villa with clay-tile roofs and an arched entrance" loading="lazy"></button><button class="g-item" aria-label="Open photo: Double-height living room with sheer curtains and a stone floor"><img src="images/penthouse-stone.jpg" alt="Double-height living room with sheer curtains and a stone floor" loading="lazy"></button><button class="g-item" aria-label="Open photo: Terracotta bathroom with a planter of heliconias"><img src="images/bath-terracotta.jpg" alt="Terracotta bathroom with a planter of heliconias" loading="lazy"></button><button class="g-item" aria-label="Open photo: Indoor courtyard with a tree and a pebble garden"><img src="images/courtyard.jpg" alt="Indoor courtyard with a tree and a pebble garden" loading="lazy"></button><button class="g-item" aria-label="Open photo: Sunlit yellow-tile shower with a patterned floor"><img src="images/bath-yellow.jpg" alt="Sunlit yellow-tile shower with a patterned floor" loading="lazy"></button><button class="g-item" aria-label="Open photo: Garden villa with a sage green upper floor and a stepping-stone lawn"><img src="images/villa-green.jpg" alt="Garden villa with a sage green upper floor and a stepping-stone lawn" loading="lazy"></button><button class="g-item" aria-label="Open photo: Penthouse living room with floor-to-ceiling glass and a city view"><img src="images/penthouse-blue.jpg" alt="Penthouse living room with floor-to-ceiling glass and a city view" loading="lazy"></button></div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer" aria-modal="true"><button class="lb-x">Close</button><button class="lb-p" aria-label="Previous photo">‹</button><img id="lbImg" src="" alt=""><p id="lbCap"></p><button class="lb-n" aria-label="Next photo">›</button></div>
+
+<section class="cta dark"><h2>Found one you like? Stand on it.</h2><a class="btn btn-gold" href="contact.html?topic=visit#book">Plan a site visit</a></section>
+</main>
+<footer class="site-footer"><div class="cols">
+  <div><a class="logo" href="index.html" aria-label="Bhopal Estate Co. home"><b>BHOPAL</b><small>ESTATE CO.</small></a><p class="brand-p">Villas, flats and commercial spaces across Bhopal, with augmented reality so you can see the finished home on the real plot.</p></div>
+  <div><h4>Explore</h4><nav class="v" aria-label="Footer"><a href="index.html">Home</a><a href="index.html#how">How it works</a><a href="properties.html">Residences</a><a href="contact.html">Visit &amp; contact</a></nav></div>
+  <div><h4>Contact</h4><nav class="v"><a href="contact.html?topic=visit#book">Plan a site visit</a><a href="contact.html?topic=brochure#book">Request the brochure</a><a href="mailto:bhopalestateco@gmail.com">bhopalestateco@gmail.com</a><a href="tel:+919664643796">+91 96646 43796</a><a href="https://instagram.com/bhopal_estate_co">Instagram</a></nav></div>
+</div>
+<div class="legal-row"><p>The images and 3D models on this site are illustrations for inspiration. They are not approved plans. What can actually be built depends on permission from the local authorities.</p><p>© <span id="yr">2026</span> Bhopal Estate Co.</p></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>

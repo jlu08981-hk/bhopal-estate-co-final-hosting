@@ -1,0 +1,11 @@
+PHOTOS USED (all in images/)
+villa-modern.jpg      Cedar Row Villas, gallery
+tower-wood.jpg        Aster Heights (collection, floor picker)
+brick-block.jpg       The Courtyard
+lake-block.jpg        Lakeview Residency
+villa-green.jpg       Maple Grove Villas
+house-brick.jpg       Orbit Business Park (placeholder, swap for a commercial photo)
+villa-tile.jpg        Villa feature on the home page (rotated upright)
+penthouse-blue.jpg    Home page hero
+penthouse-swing.jpg, penthouse-stone.jpg, courtyard.jpg, bath-terracotta.jpg, bath-yellow.jpg   Interiors and gallery
+To swap a photo, save yours with the same file name. Use only photos you own or have permission to use.
